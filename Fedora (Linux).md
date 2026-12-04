@@ -18,3 +18,5 @@ Since the release of Fedora 21 in December 2014, Fedora has offered several edit
 Fedora generally releases a new version approximately every six months.
 
 As of February 2016, Fedora Linux had an estimated 1.2 million users, including **Linus Torvalds**, the creator of the Linux kernel.
+
+![](https://www.youtube.com/watch?v=QUZR-J3XBX4)

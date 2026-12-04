@@ -31,5 +31,7 @@ Windows is the most popular desktop operating system in the world, with a report
 
 As of October 2026, Windows 11 is the most used desktop version of Windows, with a reported market share of 74%.
 
+![](https://youtu.be/Rd1kf3LJ_Gs)
+
 **Related:**
 [[Microsoft]]

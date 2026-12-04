@@ -43,3 +43,5 @@ Microsoft has been dominant in the IBM-compatible PC operating system and office
 Microsoft became the third publicly traded American company to reach a market valuation of over $1 trillion in April 2019.
 
 The company has faced criticism for alleged monopolistic and anti-competitive practices, as well as problems involving the usability, reliability and security of its software. It has also faced criticism over its role in providing services to Israel during the Gaza war.
+
+![](https://youtu.be/Xjq0kljBZnY)

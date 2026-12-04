@@ -24,3 +24,5 @@ The software engineers responsible for maintaining packages are called **package
 **Purpose and benefits**
 
 Package managers eliminate much of the need for manually installing and updating software. This is particularly useful for large organisations, whose operating systems may contain hundreds or even tens of thousands of individual software packages.
+
+![](https://youtu.be/XKQSJpffy1o)

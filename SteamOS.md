@@ -20,5 +20,8 @@ SteamOS has a dual-mode interface:
 
 SteamOS 3.0 also incorporates Valve's Proton compatibility layer, enabling many Windows games to run on Linux.
 
+![](https://youtu.be/qz9DvI-NY6k)
+
 **Related:**
 [[Valve (Corporation)]]
+[[Steam]]

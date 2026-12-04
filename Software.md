@@ -32,6 +32,8 @@ Software quality assurance and security are important aspects of development. Bu
 
 Legal considerations, including software licences and intellectual property rights, also play an important role in how software is distributed.
 
+![](https://youtu.be/MSA3WsGeTNI)
+
 **Related:**
 [[Hardware]]
 [[Programming Languages]]

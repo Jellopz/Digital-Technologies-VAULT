@@ -35,3 +35,5 @@ Apple shortened the name to "OS X" in 2011 and then changed it to "macOS" in 201
 In 2020, macOS Big Sur was presented as version 11, marking a significant departure after 16 releases of Mac OS X/macOS 10.x. However, the naming convention continued to reference places within California.
 
 In 2025, Apple unified the version numbers across all of its products to align with the year following their announcement. As a result, macOS Tahoe, announced at the 2025 Worldwide Developers Conference, was given the version number macOS 26.
+
+![](https://www.youtube.com/watch?v=dqvgAqBnxbs)

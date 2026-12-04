@@ -43,3 +43,8 @@ You don't need to be an expert to contribute.
 Fork the repository, make your changes, and submit a pull request.
 
 Let's build an encyclopedia together.
+
+[Project Source and Original Repository](https://github.com/Jellopz/Digital-Technologies-VAULT)
+
+![](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/C64c_system.jpg/250px-C64c_system.jpg)
+

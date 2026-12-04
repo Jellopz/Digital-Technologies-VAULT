@@ -45,3 +45,5 @@ The C++23 standard was ratified and published by ISO in October 2024 as ISO/IEC 
 Before its initial standardisation, C++ was developed by Bjarne Stroustrup at Bell Labs beginning in 1979. His goal was to create an efficient and flexible language similar to C while providing higher-level features for organising programs.
 
 Since 2012, C++ has followed a three-year release schedule, with C++29 planned as a future standard.
+
+![](https://www.youtube.com/watch?v=MNeX4EGtR5Y&t)

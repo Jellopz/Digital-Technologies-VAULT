@@ -23,6 +23,8 @@ There are different kernel architecture designs:
 
 This central component of a computer system is responsible for executing programs. The kernel takes responsibility for deciding at any time which of the many running programs should be allocated to the processor or processors.
 
+![](https://www.youtube.com/watch?v=5S-tTDeFZfY)
+
 **Related:**
 [[Operating Systems]]
 [[Hardware]]

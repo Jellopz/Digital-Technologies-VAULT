@@ -5,3 +5,5 @@ The form, design, and implementation of CPUs have changed over time, but their f
 Most modern CPUs are implemented on integrated circuit IC microprocessors, with one or more CPUs on a single IC chip. Microprocessor chips with multiple CPUs are called multi-core processors MCPs. The individual physical CPUs, called processor cores, can also be multithreaded to support CPU-level multithreading.
 
 An IC that contains a CPU may also contain memory, peripheral interfaces, and other components of a computer; such integrated devices are variously called microcontrollers or systems on chip SoCs.
+
+![](https://www.youtube.com/watch?v=jx-w2o-Lj8g)

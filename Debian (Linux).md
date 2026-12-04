@@ -25,3 +25,5 @@ As of November 2026, the stable release is **Debian 13 "Trixie"**, released on 9
 Since 1997, Debian has operated independently through **Software in the Public Interest (SPI)**, a non-profit organisation established by project members to manage its assets and trademarks.
 
 The project previously received support from the Free Software Foundation between 1994 and 1995, but the sponsorship ended following disagreements.
+
+![](https://www.youtube.com/watch?v=UklxKvXoRYc)

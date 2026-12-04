@@ -40,6 +40,8 @@ Originally developed for x86-based personal computers, Linux has since been adap
 
 When combined with Android, which uses a Linux-based kernel and is designed for smartphones, Linux-based systems have the largest installed base of all general-purpose operating systems.
 
+![](https://www.youtube.com/watch?v=eQbIxEw3AI0)
+
 **Related:**
 [[Operating Systems]]
 [[Kernels]]

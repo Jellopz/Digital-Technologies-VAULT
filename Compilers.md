@@ -46,3 +46,6 @@ A compiler typically performs several operations, known as _phases_. Depending o
 These phases are generally implemented as separate, modular components to improve efficiency and correctness.
 
 **Compiler correctness** is particularly important. Errors caused by incorrect compiler behaviour can be difficult to identify and resolve, so compiler developers invest significant effort in ensuring that the generated output behaves as intended.
+
+
+![](https://www.youtube.com/watch?v=xLuKxomEUiQ)

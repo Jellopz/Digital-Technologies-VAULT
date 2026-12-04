@@ -15,6 +15,8 @@ Early programming languages were closely tied to computer hardware. Modern langu
 
 These languages are known as **high-level programming languages**.
 
+![](https://youtu.be/EGQh5SZctaE)
+
 **Related:**
 [[CPP]]
 [[Python]]

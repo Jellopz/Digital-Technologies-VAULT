@@ -8,6 +8,8 @@ There are three main purposes that an operating system fulfills:
 
 3. **Common services:** Operating systems provide common services, such as an interface for accessing network and disk devices. This enables an application to run on different hardware without needing to be rewritten. Which services to include in an operating system varies greatly, and this functionality makes up the great majority of code for most operating systems.
 
+![](https://youtu.be/26QPDBe-NB8)
+
 **Related:**
 [[Windows (Microsoft)]]
 [[MacOS (Apple)]]

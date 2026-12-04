@@ -7,4 +7,8 @@ Electronic hardware can range from individual chips and circuits to large, distr
 For example, almost every computer contains a **power supply**, which provides electricity to the data-processing components but does not directly process data itself.
 
 Similarly, a computer may send information to a **monitor** or **audio amplifier**. These devices produce visual or audio output but are not directly involved in the computer's computational processes.
+
+**Related:**
 [[Software]]
+[[CPU]]
+[[GPU]]
